@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "elytraswap",
+  "version": "2.0.0",
+  "name": "Elytra Swap",
+  "description": "Client-side Elytra, chestplate, mace and rocket swapping helper.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.elytraswap.ElytraSwapClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
